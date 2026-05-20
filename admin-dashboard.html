@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard | CCBMS</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body id="adminDashboardPage">
+  <main class="page-wrap">
+    <section class="card">
+      <div class="dashboard-topbar">
+        <div>
+          <h2>Admin Dashboard</h2>
+          <p class="muted">Manage and resolve complaints.</p>
+        </div>
+        <button class="btn btn-light" type="button" onclick="logoutToAdmin()">Logout</button>
+      </div>
+
+      <div id="adminSummary" class="stats-grid"></div>
+    </section>
+
+    <section class="card" style="margin-top: 24px;">
+  <h2 style="margin-bottom:16px;">All Complaints</h2>
+  <div id="adminComplaintList"></div>
+</section>
+  </main>
+
+  <script src="../js/app.js"></script>
+</body>
+</html>
